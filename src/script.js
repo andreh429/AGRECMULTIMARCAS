@@ -1,0 +1,1 @@
+/* Script principal para o site AGREC Multimarcas */
